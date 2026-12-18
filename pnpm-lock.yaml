@@ -267,8 +267,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       aws-cdk:
-        specifier: ^2.1149.0
-        version: 2.1149.0
+        specifier: ^2.1150.0
+        version: 2.1150.0
       dotenv:
         specifier: ^18.0.10
         version: 18.0.10
@@ -313,8 +313,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       aws-cdk:
-        specifier: ^2.1149.0
-        version: 2.1149.0
+        specifier: ^2.1150.0
+        version: 2.1150.0
       eslint:
         specifier: ^10.16.0
         version: 10.16.0
@@ -366,8 +366,8 @@ packages:
       '@middy/core':
         optional: true
 
-  '@aws-sdk/client-bedrock-runtime@3.1188.0':
-    resolution: {integrity: sha512-rhIyRM0nc8t5UvQMr0/MkY3Ceqpt+WIVeMVvZiqYCRIeJ/RfbwvDk32CpQ5oEQRVHaIhDVqFfVpI2aAvDadTpw==}
+  '@aws-sdk/client-bedrock-runtime@3.1189.0':
+    resolution: {integrity: sha512-9cZ69pTsK8bedYokPCfvVF/4Wp/+LV4rSae4JYhtOxQmLLZWXJCdZFJ+XCUlXXMjGMy8UmFseoeFEr9lIeWkBw==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.4':
@@ -428,6 +428,10 @@ packages:
 
   '@aws-sdk/token-providers@3.1188.0':
     resolution: {integrity: sha512-7E9voWpeCvUhMQpXWaaiLcBBosZQ70RTfktefD0gWE1RvP7qtAMTz7oN23BMI73T7uy8n7CI61X97PNgGdlRtQ==}
+    engines: {node: '>=20.0.0'}
+
+  '@aws-sdk/token-providers@3.1189.0':
+    resolution: {integrity: sha512-fCIStUTBLvyBfXV5rnOUVWk90zQt3GQjvEBNEKNMTs+9QsVNCQlMH94syceGJPQaeXsf+EH+K1h4N4MMVymlhw==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/types@3.975.2':
@@ -1661,8 +1665,8 @@ packages:
     peerDependencies:
       acorn: ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  acorn@8.19.0:
-    resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -1700,9 +1704,9 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1149.0:
-    resolution: {integrity: sha512-Cj6iGj/lVCf8iSFNZeSjpTbh42yO1uINg9pSYcBJ3wfTwWRk0xQGu2YAi/iON+RWEWGJlJNT+TNewBx05Wd9Sw==}
-    engines: {node: '>= 18.0.0'}
+  aws-cdk@2.1150.0:
+    resolution: {integrity: sha512-As5zs8aeIaBmrX3vFroo1C+oKVAPL0fAmupF9A1uc3oBiRPArQbkdTEEnc6ojcpHx0f7J4U/xKO9nqgV1+l6fQ==}
+    engines: {node: '>= 22.0.0'}
     hasBin: true
 
   balanced-match@4.0.4:
@@ -2526,14 +2530,14 @@ snapshots:
     dependencies:
       '@aws-lambda-powertools/commons': 2.37.0
 
-  '@aws-sdk/client-bedrock-runtime@3.1188.0':
+  '@aws-sdk/client-bedrock-runtime@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
       '@aws-sdk/eventstream-handler-node': 3.972.44
       '@aws-sdk/middleware-eventstream': 3.972.40
       '@aws-sdk/middleware-websocket': 3.972.70
-      '@aws-sdk/token-providers': 3.1188.0
+      '@aws-sdk/token-providers': 3.1189.0
       '@aws-sdk/types': 3.975.2
       '@smithy/core': 3.42.0
       '@smithy/fetch-http-handler': 5.8.1
@@ -2679,6 +2683,15 @@ snapshots:
       tslib: 2.9.1
 
   '@aws-sdk/token-providers@3.1188.0':
+    dependencies:
+      '@aws-sdk/core': 3.981.4
+      '@aws-sdk/nested-clients': 3.998.7
+      '@aws-sdk/types': 3.975.2
+      '@smithy/core': 3.42.0
+      '@smithy/types': 4.21.0
+      tslib: 2.9.1
+
+  '@aws-sdk/token-providers@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/nested-clients': 3.998.7
@@ -3426,7 +3439,7 @@ snapshots:
 
   '@strands-agents/sdk@1.28.0(@modelcontextprotocol/client@2.5.0)(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-metrics-otlp-http@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-http@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/resources@3.1.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-metrics@3.1.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.1(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-node@2.12.1(@opentelemetry/api@1.10.0))(@smithy/types@4.21.0)(zod@4.6.7)':
     dependencies:
-      '@aws-sdk/client-bedrock-runtime': 3.1188.0
+      '@aws-sdk/client-bedrock-runtime': 3.1189.0
       '@aws-sdk/credential-provider-node': 3.972.102
       '@modelcontextprotocol/client': 2.5.0
       '@modelcontextprotocol/ext-tasks': 0.2.3(@modelcontextprotocol/client@2.5.0)
@@ -3537,11 +3550,11 @@ snapshots:
 
   '@vitest/spy@5.1.2': {}
 
-  acorn-jsx@5.3.2(acorn@8.19.0):
+  acorn-jsx@5.3.2(acorn@8.19.2):
     dependencies:
-      acorn: 8.19.0
+      acorn: 8.19.2
 
-  acorn@8.19.0: {}
+  acorn@8.19.2: {}
 
   ajv@6.15.0:
     dependencies:
@@ -3565,7 +3578,7 @@ snapshots:
       '@aws-cdk/cloud-assembly-schema': 55.7.0
       constructs: 10.8.1
 
-  aws-cdk@2.1149.0: {}
+  aws-cdk@2.1150.0: {}
 
   balanced-match@4.0.4: {}
 
@@ -3710,8 +3723,8 @@ snapshots:
 
   espree@11.2.0:
     dependencies:
-      acorn: 8.19.0
-      acorn-jsx: 5.3.2(acorn@8.19.0)
+      acorn: 8.19.2
+      acorn-jsx: 5.3.2(acorn@8.19.2)
       eslint-visitor-keys: 5.0.1
 
   esquery@1.7.0:
