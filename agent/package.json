@@ -11,7 +11,7 @@
     "lint-fix": "oxfmt && oxlint . --fix"
   },
   "dependencies": {
-    "@aws-lambda-powertools/logger": "^2.37.0",
+    "@aws-lambda-powertools/logger": "^2.38.0",
     "@aws-sdk/credential-provider-node": "^3.973.2",
     "@dotenvx/dotenvx": "^2.38.2",
     "@modelcontextprotocol/client": "^2.6.0",
@@ -27,7 +27,7 @@
     "@opentelemetry/sdk-node": "^0.303.0",
     "@opentelemetry/sdk-trace-base": "^2.12.2",
     "@opentelemetry/sdk-trace-node": "^2.12.2",
-    "@strands-agents/sdk": "^1.29.0",
+    "@strands-agents/sdk": "^1.30.0",
     "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1",
     "uuid": "^14.0.3"
@@ -43,7 +43,7 @@
     "oxlint-plugin-awscdk": "^1.0.6",
     "tsx": "^4.23.16",
     "typescript": "~7.0.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }
